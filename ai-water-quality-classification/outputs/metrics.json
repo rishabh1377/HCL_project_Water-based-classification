@@ -1,0 +1,72 @@
+{
+  "project": "AI-Based Water Quality Classification",
+  "dataset_type": "synthetic_simulated_sensor_data",
+  "random_seed": 20261115,
+  "total_records": 1200,
+  "records_per_class": {
+    "Good": 400,
+    "Poor": 400,
+    "Moderate": 400
+  },
+  "training_records": 900,
+  "testing_records": 300,
+  "model": "RandomForestClassifier",
+  "number_of_trees": 200,
+  "test_accuracy": 0.99,
+  "classification_report": {
+    "Good": {
+      "precision": 0.9900990099009901,
+      "recall": 1.0,
+      "f1-score": 0.9950248756218906,
+      "support": 100.0
+    },
+    "Moderate": {
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1-score": 0.9900990099009901,
+      "support": 100.0
+    },
+    "Poor": {
+      "precision": 1.0,
+      "recall": 0.97,
+      "f1-score": 0.9847715736040609,
+      "support": 100.0
+    },
+    "accuracy": 0.99,
+    "macro avg": {
+      "precision": 0.9901637222545784,
+      "recall": 0.9899999999999999,
+      "f1-score": 0.9899651530423138,
+      "support": 300.0
+    },
+    "weighted avg": {
+      "precision": 0.9901637222545784,
+      "recall": 0.99,
+      "f1-score": 0.9899651530423138,
+      "support": 300.0
+    }
+  },
+  "class_order_confusion_matrix": [
+    [
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      100,
+      0
+    ],
+    [
+      1,
+      2,
+      97
+    ]
+  ],
+  "class_order": [
+    "Good",
+    "Moderate",
+    "Poor"
+  ],
+  "warning": "Results are from synthetic data and do not establish potability or replace laboratory testing."
+}

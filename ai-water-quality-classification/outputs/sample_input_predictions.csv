@@ -1,0 +1,6 @@
+pH,Turbidity_NTU,TDS_mg_L,Temperature_C,Predicted_Class,Model_Confidence
+7.2,0.6,320,25.0,Good,0.995
+7.4,3.2,850,27.0,Moderate,0.99
+5.8,0.8,280,23.0,Poor,0.875
+7.1,8.5,600,29.0,Poor,0.98
+8.0,0.9,2300,30.0,Poor,0.98

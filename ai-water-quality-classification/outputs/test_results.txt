@@ -1,0 +1,30 @@
+test_01_total_records (test_water_quality.TestDatasetGeneration.test_01_total_records) ... ok
+test_02_columns (test_water_quality.TestDatasetGeneration.test_02_columns) ... ok
+test_03_class_balance (test_water_quality.TestDatasetGeneration.test_03_class_balance) ... ok
+test_04_no_missing_values (test_water_quality.TestDatasetGeneration.test_04_no_missing_values) ... ok
+test_05_reproducible (test_water_quality.TestDatasetGeneration.test_05_reproducible) ... ok
+test_06_labels_follow_rules (test_water_quality.TestDatasetGeneration.test_06_labels_follow_rules) ... ok
+test_07_value_ranges (test_water_quality.TestDatasetGeneration.test_07_value_ranges) ... ok
+test_01_program_exits_cleanly (test_water_quality.TestEndToEnd.test_01_program_exits_cleanly) ... ok
+test_02_expected_files_created (test_water_quality.TestEndToEnd.test_02_expected_files_created) ... ok
+test_03_split_sizes (test_water_quality.TestEndToEnd.test_03_split_sizes) ... ok
+test_04_accuracy_at_least_95_percent (test_water_quality.TestEndToEnd.test_04_accuracy_at_least_95_percent) ... ok
+test_05_confusion_matrix_sums_to_300 (test_water_quality.TestEndToEnd.test_05_confusion_matrix_sums_to_300) ... ok
+test_06_saved_model_reloads_and_predicts (test_water_quality.TestEndToEnd.test_06_saved_model_reloads_and_predicts) ... ok
+test_good_boundary (test_water_quality.TestRuleFunction.test_good_boundary) ... ok
+test_moderate_tds (test_water_quality.TestRuleFunction.test_moderate_tds) ... ok
+test_moderate_turbidity (test_water_quality.TestRuleFunction.test_moderate_turbidity) ... ok
+test_poor_ph_high (test_water_quality.TestRuleFunction.test_poor_ph_high) ... ok
+test_poor_ph_low (test_water_quality.TestRuleFunction.test_poor_ph_low) ... ok
+test_poor_tds (test_water_quality.TestRuleFunction.test_poor_tds) ... ok
+test_poor_turbidity (test_water_quality.TestRuleFunction.test_poor_turbidity) ... ok
+test_tc1_good (test_water_quality.TestSamplePredictions.test_tc1_good) ... ok
+test_tc2_moderate (test_water_quality.TestSamplePredictions.test_tc2_moderate) ... ok
+test_tc3_poor_low_ph (test_water_quality.TestSamplePredictions.test_tc3_poor_low_ph) ... ok
+test_tc4_poor_turbidity (test_water_quality.TestSamplePredictions.test_tc4_poor_turbidity) ... ok
+test_tc5_poor_tds (test_water_quality.TestSamplePredictions.test_tc5_poor_tds) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.829s
+
+OK

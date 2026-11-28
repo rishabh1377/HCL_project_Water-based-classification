@@ -1,0 +1,4 @@
+,Predicted_Good,Predicted_Moderate,Predicted_Poor
+Actual_Good,100,0,0
+Actual_Moderate,0,100,0
+Actual_Poor,1,2,97
